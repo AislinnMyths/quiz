@@ -1,6 +1,7 @@
 import { categories } from "./quizData";
 import CategoryCard from "./categoryCard";
 import Button from "./button";
+import { useState } from "react";
 
 export default function Results({
   score,
@@ -9,6 +10,7 @@ export default function Results({
   onHome,
   questions,
 }) {
+  const [isOpen, setIsOpen] = useState(false);
   const percentage = (score / questions.length) * 100;
   const otherCategories = categories.filter(
     (catFilter) => catFilter.id !== category,
@@ -28,9 +30,15 @@ export default function Results({
       </p>
       <p className="text-mint text-4xl font-semibold">{getMessage()}</p>
 
-      <div className="stack mt-12 mb-12">
+      <div className={`stack mt-12 mb-12 ${isOpen ? "open" : ""}`}>
         {otherCategories.map((cat) => (
-          <CategoryCard key={cat.id} cat={cat} onSelect={onSelect} />
+          <CategoryCard
+            key={cat.id}
+            cat={cat}
+            onSelect={onSelect}
+            isOpen={isOpen}
+            onOpen={() => setIsOpen(true)}
+          />
         ))}
       </div>
 
