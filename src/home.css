@@ -22,7 +22,7 @@
 
 .c2 {
   background: linear-gradient(135deg, #553555, #755b69, #553555);
-  transform: rotate(0 deg);
+  transform: rotate(0deg);
   z-index: 2;
 }
 .c3 {
@@ -31,13 +31,16 @@
   z-index: 3;
 }
 
-/* on hovere, the cards fan out: the eside cards move away and tilt, the middle only lifts*/
-.stack:hover .c1 {
+/* on hover, the cards fan out: the eside cards move away and tilt, the middle only lifts*/
+.stack:hover .c1,
+.stack.open .c1 {
   transform: translate(-140px, -30px) rotate(-22deg);
 }
-.stack:hover .c2 {
+.stack:hover .c2,
+.stack.open .c2 {
   transform: translate(0px, -55px) rotate(0deg);
 }
-.stack:hover .c3 {
+.stack:hover .c3,
+.stack.open .c3 {
   transform: translate(140px, -30px) rotate(22deg);
 }
