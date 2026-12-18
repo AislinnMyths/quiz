@@ -54,3 +54,10 @@
 .stack.twoCards.open .card:nth-child(2) {
   transform: translate(80px, -30px) rotate(10deg);
 }
+
+/*Below 530px escale the cards*/
+@media (max-width: 530px) {
+  .stack {
+    transform: scale(0.7);
+  }
+}
