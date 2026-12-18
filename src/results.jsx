@@ -30,7 +30,7 @@ export default function Results({
       </p>
       <p className="text-mint text-4xl font-semibold">{getMessage()}</p>
 
-      <div className={`stack mt-12 mb-12 ${isOpen ? "open" : ""}`}>
+      <div className={`stack mt-12 mb-12 twoCards ${isOpen ? "open" : ""}`}>
         {otherCategories.map((cat) => (
           <CategoryCard
             key={cat.id}

@@ -44,3 +44,13 @@
 .stack.open .c3 {
   transform: translate(140px, -30px) rotate(22deg);
 }
+
+.stack.twoCards:hover .card:nth-child(1),
+.stack.twoCards.open .card:nth-child(1) {
+  transform: translate(-80px, -30px) rotate(-10deg);
+}
+
+.stack.twoCards:hover .card:nth-child(2),
+.stack.twoCards.open .card:nth-child(2) {
+  transform: translate(80px, -30px) rotate(10deg);
+}
